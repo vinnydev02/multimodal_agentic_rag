@@ -2,7 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+CACHEDIR.TAG
 # C extensions
 *.so
 
@@ -12,6 +12,9 @@ build/
 develop-eggs/
 dist/
 downloads/
+storage/
+data/
+model_cache/
 eggs/
 .eggs/
 lib/
